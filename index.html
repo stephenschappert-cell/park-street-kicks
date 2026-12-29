@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Park Street Kicks | Sneaker Cleaning & Care | Hartford</title>
+  <style>
+    :root { --navy: #0b1f3a; --blue: #2563eb; --light: #f8fafc; --text: #1e293b; --muted: #64748b; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--text); background: #fff; }
+    header { background: var(--navy); color: white; padding: 1rem 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
+    header .logo { font-weight: 700; font-size: 1.3rem; letter-spacing: -0.3px; }
+    nav a { color: white; text-decoration: none; margin-left: 1.6rem; font-weight: 500; font-size: 0.95rem; }
+    nav a:hover { color: #93c5fd; }
+    .hero { position: relative; height: 72vh; min-height: 420px; background: linear-gradient(to right, rgba(11,31,58,0.72), rgba(11,31,58,0.4)), url('https://placehold.co/1200x600/0b1f3a/white?text=Fresh+Kicks') center/cover no-repeat; display: flex; align-items: center; color: white; }
+    .hero-inner { max-width: 680px; padding: 0 6%; }
+    .hero h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1.1; margin-bottom: 0.8rem; font-weight: 700; }
+    .hero p { font-size: 1.15rem; margin-bottom: 1.6rem; opacity: 0.95; max-width: 480px; }
+    .btn { display: inline-block; background: var(--blue); color: white; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin-right: 0.6rem; }
+    .btn:hover { background: #1d4ed8; }
+    .btn-outline { background: transparent; border: 2px solid white; }
+    section { padding: 4.5rem 6%; max-width: 1200px; margin: 0 auto; }
+    h2 { font-size: 2.1rem; text-align: center; margin-bottom: 0.4rem; color: var(--navy); }
+    .sub { text-align: center; color: var(--muted); margin-bottom: 2.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem; }
+    .card { background: var(--light); border-radius: 12px; padding: 1.6rem; text-align: center; }
+    .card h3 { color: var(--blue); margin-bottom: 0.4rem; }
+    .price { font-size: 1.5rem; font-weight: 700; color: var(--navy); margin: 0.5rem 0; }
+    .product { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.06); text-align: center; }
+    .product img { width: 100%; height: 220px; object-fit: cover; background: #f1f5f9; }
+    .product div { padding: 1.1rem; }
+    .location { background: var(--light); text-align: center; padding: 4rem 6%; }
+    .location img { width: 100%; max-width: 900px; border-radius: 12px; margin: 1.5rem auto; display: block; background: #e2e8f0; }
+    form { max-width: 480px; margin: 1.5rem auto; display: flex; flex-direction: column; gap: 0.75rem; }
+    input, textarea { padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+    textarea { min-height: 110px; }
+    footer { background: var(--navy); color: white; text-align: center; padding: 2rem; font-size: 0.9rem; }
+    @media (max-width: 700px) { header { flex-direction: column; gap: 0.7rem; } nav a { margin: 0 0.7rem; } .hero { height: 60vh; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Park Street Kicks</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Fresh Kicks.<br>Right on Park Street.</h1>
+      <p>Professional sneaker cleaning, restoration, and care in Hartford. Drop off your pairs and pick them up looking new.</p>
+      <a href="#services" class="btn">See Services</a>
+      <a href="#contact" class="btn btn-outline">Book Drop-Off</a>
+    </div>
+  </div>
+  <section id="services">
+    <h2>Services</h2>
+    <p class="sub">Straightforward pricing. No surprises.</p>
+    <div class="grid">
+      <div class="card"><h3>Basic Clean</h3><div class="price">$29</div><p>Uppers, midsoles, outsoles & laces cleaned and deodorized.</p></div>
+      <div class="card"><h3>Deep Clean</h3><div class="price">$45</div><p>Full interior + exterior clean, stain treatment, and deep deodorizing.</p></div>
+      <div class="card"><h3>Restoration</h3><div class="price">From $75</div><p>Un-yellowing, sole work, minor repairs. Quoted after inspection.</p></div>
+    </div>
+  </section>
+  <section id="products">
+    <h2>Featured Products</h2>
+    <p class="sub">Kits, laces, protectants, and restored pairs — in store.</p>
+    <div class="grid">
+      <div class="product"><img src="https://placehold.co/400x300/f8fafc/0b1f3a?text=Cleaning+Kit" alt="Cleaning Kit"><div><h3>Premium Cleaning Kit</h3><div class="price">$28</div></div></div>
+      <div class="product"><img src="https://placehold.co/400x300/f8fafc/0b1f3a?text=Laces" alt="Laces"><div><h3>Replacement Laces</h3><div class="price">$8–$12</div></div></div>
+      <div class="product"><img src="https://placehold.co/400x300/f8fafc/0b1f3a?text=Restored+Sneakers" alt="Restored Sneakers"><div><h3>Restored Sneakers</h3><div class="price">From $45</div></div></div>
+    </div>
+  </section>
+  <div class="location" id="location">
+    <h2>Location</h2>
+    <p class="sub">532 Park Street, Hartford, CT 06106</p>
+    <img src="https://placehold.co/900x400/e2e8f0/0b1f3a?text=Storefront+on+Park+Street" alt="Storefront">
+    <p>Tue–Sat · 10am–6pm</p>
+    <p style="margin-top:1rem;"><a href="https://maps.google.com/?q=532+Park+Street,+Hartford,+CT" class="btn" target="_blank">Get Directions</a></p>
+  </div>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">Text a photo for a quick quote or book a drop-off.</p>
+    <form onsubmit="event.preventDefault(); alert('Demo form — call or text 860-880-0597 for real bookings.');">
+      <input type="text" placeholder="Name" required>
+      <input type="tel" placeholder="Phone" required>
+      <textarea placeholder="What do you need cleaned?"></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p style="text-align:center; margin-top:1rem;"><a href="tel:8608800597" class="btn">Call / Text 860-880-0597</a></p>
+  </section>
+  <footer>Park Street Kicks · 532 Park Street, Hartford, CT · Demo site</footer>
+</body>
+</html>
